@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Shaxsiy rivojlanish",
+    "content": "Assalomu aleykum hammaga",
+    "category": "Personal",
+    "tags": [
+      "Hey",
+      "Nima gap"
+    ],
+    "createdAt": "2025-09-27T11:57:28.781Z",
+    "updatedAt": "2025-09-27T12:10:50.975Z"
+  },
+  {
+    "id": 4,
+    "title": "Java Script",
+    "content": "Hello world",
+    "category": "IT Technology",
+    "tags": [
+      "Tech",
+      "Programming"
+    ],
+    "createdAt": "2025-09-27T12:04:37.364Z",
+    "updatedAt": "2025-09-27T12:07:26.120Z"
+  }
+]
